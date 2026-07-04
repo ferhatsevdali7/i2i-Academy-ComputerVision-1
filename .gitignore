@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+Env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.idea/
+.vscode/
+
+# Local configuration/OS files
+.DS_Store
+Thumbs.db
+
+# Homework solution document (Not to be uploaded to GitHub)
+solution.txt
